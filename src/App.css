@@ -1,0 +1,81 @@
+/* Layout and section spacing */
+.app {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.container {
+  width: 100%;
+  max-width: 1110px;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 9999px;
+  transition: opacity 0.2s, background-color 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn--primary {
+  background-color: var(--cyan);
+  color: var(--white);
+}
+
+.btn--primary:hover {
+  background-color: hsl(180, 66%, 60%);
+}
+
+.btn--dark {
+  background-color: var(--dark-violet);
+  color: var(--white);
+}
+
+.btn--dark:hover {
+  background-color: hsl(257, 27%, 35%);
+}
+
+.btn--block {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .btn--block-mobile {
+    width: auto;
+  }
+}
+
+/* Form error state */
+.input-error {
+  border: 3px solid var(--red) !important;
+}
+
+.input-error::placeholder {
+  color: var(--red);
+}
+
+.error-message {
+  font-size: 0.875rem;
+  color: var(--red);
+  margin-top: 0.25rem;
+  font-style: italic;
+}

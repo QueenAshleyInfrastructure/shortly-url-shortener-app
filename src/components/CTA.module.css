@@ -1,0 +1,44 @@
+.section {
+  background: var(--dark-violet);
+  background-image: url('/images/bg-boost-mobile.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--white);
+  margin: 0 0 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.875rem 2rem;
+  background: var(--cyan);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 1.125rem;
+  border-radius: 9999px;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+  background: hsl(180, 66%, 60%);
+  color: var(--white);
+}
+
+@media (min-width: 768px) {
+  .section {
+    background-image: url('/images/bg-boost-desktop.svg');
+    background-size: cover;
+    padding: 4.5rem 2rem;
+  }
+
+  .title {
+    font-size: 2.25rem;
+    margin-bottom: 2rem;
+  }
+}
